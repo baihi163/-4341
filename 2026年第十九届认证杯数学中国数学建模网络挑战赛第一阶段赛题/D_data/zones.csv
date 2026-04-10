@@ -1,0 +1,9 @@
+﻿zone_id,zone_name_cn,zone_name_en,zone_type,center_x,center_y,is_entry,is_anchor
+Z1,主入口广场,Entry Plaza,入口区,17,50,1,0
+Z2,停车场连廊,Parking Link,入口区,17,19,1,0
+Z3,餐饮东区,Dining East,餐饮区,37,50,0,1
+Z4,咖啡轻食区,Coffee Area,咖啡轻食区,37,19,0,1
+Z5,中庭休闲区,Central Court,休闲区,62,50,0,1
+Z6,零售店铺区,Retail Area,零售区,62,19,0,1
+Z7,娱乐影院区,Cinema Zone,娱乐区,82,50,0,1
+Z8,夜间餐饮区,Night Dining,夜间餐饮区,82,19,0,1

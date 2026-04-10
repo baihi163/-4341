@@ -1,0 +1,8 @@
+﻿parameter,value,description
+total_budget_yuan,52000.0,柜机固定建设预算上限
+battery_unit_cost_yuan,65.0,单个充电宝成本
+total_batteries_limit,220.0,初始可投放充电宝总数上限
+shortage_penalty_per_unit,30.0,每发生1次借空造成的惩罚系数
+overflow_penalty_per_unit,24.0,每发生1次还满造成的惩罚系数
+walk_distance_limit_m,350.0,建议最大可接受步行距离
+dispatch_cost_per_battery_km,1.2,调拨1个充电宝每公里成本

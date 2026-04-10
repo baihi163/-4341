@@ -1,0 +1,5 @@
+﻿编号,名称,文件路径,来源数据,来源脚本,说明
+Fig1,系统功率流时序图,D:/数模数维杯比赛/图片/q1_postprocess生成图片\图片\fig1_power_flow_timeseries.png,q1_dispatch_result.csv + timeseries_15min.csv,q1_postprocess.py::plot_figures,展示购售电、光伏、储能和EV净出力随时间变化
+Fig2,供需平衡与负荷分解,D:/数模数维杯比赛/图片/q1_postprocess生成图片\图片\fig2_supply_demand_balance.png,q1_dispatch_result.csv + timeseries_15min.csv,q1_postprocess.py::plot_figures,展示基础负荷/EV/储能负荷分解与供需对比
+Fig3,储能电量与充放电功率,D:/数模数维杯比赛/图片/q1_postprocess生成图片\图片\fig3_ess_soc_and_power.png,q1_dispatch_result.csv,q1_postprocess.py::plot_figures,双轴展示SOC与充放电功率
+Fig4,购电功率与购电电价关系,D:/数模数维杯比赛/图片/q1_postprocess生成图片\图片\fig4_buy_power_vs_price.png,q1_dispatch_result.csv + timeseries_15min.csv,q1_postprocess.py::plot_figures,散点+线性拟合并标注相关系数

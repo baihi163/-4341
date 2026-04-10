@@ -1,0 +1,5 @@
+﻿编号,名称,文件路径,来源数据,来源脚本,说明
+Tab1,调度结果明细表,D:/数模数维杯比赛/图片/q1_postprocess生成图片\表格\q1_dispatch_result.csv,timeseries_15min.csv + ev_sessions.csv + asset_parameters.csv,q1_solver.py,15分钟粒度的购售电、储能、EV聚合功率及储能电量
+Tab2,EV缺口结果表,D:/数模数维杯比赛/图片/q1_postprocess生成图片\表格\q1_ev_shortage.csv,q1_solver.py 优化求解结果,q1_solver.py,每个EV会话的最终未满足电量缺口
+Tab3,EV可满足性证明表(全量),D:/数模数维杯比赛/图片/q1_postprocess生成图片\表格\q1_ev_feasibility_proof.csv,ev_sessions.csv + timeseries_15min.csv + q1_ev_shortage.csv,q1_postprocess.py::build_ev_feasibility_table,理论可达性、实际缺口、原因分类的完整证明表
+Tab4,EV问题会话证明子表,D:/数模数维杯比赛/图片/q1_postprocess生成图片\表格\q1_ev_feasibility_issue_only.csv,q1_ev_feasibility_proof.csv(筛选),q1_postprocess.py::build_ev_feasibility_table,仅保留有缺口或理论不可达会话，便于论文直接引用
